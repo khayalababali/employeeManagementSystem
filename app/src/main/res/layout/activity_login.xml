@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F3F6FC"
+    android:padding="24dp">
+
+    <!-- ScrollView는 반드시 자식이 하나만 가능 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <!-- 상단 아이콘 -->
+        <ImageView
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:src="@drawable/ic_security"
+            android:textColor="#2C6CF6"
+            android:layout_marginTop="28dp"/>
+
+        <!-- 제목 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="회사 관리 시스템"
+            android:textStyle="bold"
+            android:textSize="22sp"
+            android:layout_marginTop="16dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="로그인하여 시스템에 접근하세요"
+            android:textColor="#666"
+            android:layout_marginTop="4dp"/>
+
+        <!-- 카드 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/box_round_white"
+            android:padding="26dp"
+            android:orientation="vertical"
+            android:layout_marginTop="24dp">
+
+            <!-- 로그인 타입 선택 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btnStaff"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_weight="1"
+                    android:text="사원"
+                    android:background="@drawable/login_type_selected"/>
+
+                <Button
+                    android:id="@+id/btnAdmin"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_weight="1"
+                    android:layout_marginLeft="10dp"
+                    android:text="관리자"
+                    android:background="@drawable/login_type_unselected"/>
+            </LinearLayout>
+
+            <!-- 이메일 입력 -->
+            <EditText
+                android:id="@+id/inputEmail"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="20dp"
+                android:background="@drawable/input_box"
+                android:hint="your.email@company.com"
+                android:inputType="textEmailAddress"
+                android:padding="12dp"/>
+
+            <!-- 비밀번호 입력 -->
+            <EditText
+                android:id="@+id/inputPw"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/input_box"
+                android:hint="비밀번호"
+                android:inputType="textPassword"
+                android:padding="12dp"/>
+
+            <!-- 로그인 버튼 -->
+            <Button
+                android:id="@+id/btnLogin"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="로그인"
+                android:layout_marginTop="24dp"
+                android:background="@drawable/btn_dark"/>
+
+            <!-- 테스트 계정 박스 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/box_light"
+                android:padding="16dp"
+                android:layout_marginTop="20dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="테스트 계정:"
+                    android:textStyle="bold"
+                    android:textColor="#333"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:text="관리자: admin@company.com / admin123"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="사원: minsu.kim@company.com / password123"/>
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>
